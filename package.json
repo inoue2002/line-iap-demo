@@ -9,11 +9,13 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@line/liff": "^2.27.3",
     "next": "16.1.6",
     "react": "19.2.3",
     "react-dom": "19.2.3"
   },
   "devDependencies": {
+    "@line/liff-mock": "^1.0.4",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",

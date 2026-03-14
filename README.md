@@ -1,5 +1,11 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## LINE ミニアプリ
+
+以下の QR コードからアクセスできます。
+
+[![QR Code](https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https%3A%2F%2Fminiapp.line.me%2F2009447054-GSf0hM0V)](https://miniapp.line.me/2009447054-GSf0hM0V)
+
 ## Getting Started
 
 First, run the development server:
